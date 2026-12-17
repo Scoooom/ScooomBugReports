@@ -21,7 +21,7 @@ body:
         - "Quick Wrap-Up"
         - "Autumn Rush"
         - "Flux Settings"
-        - "Custom Plants"
+        - "Magic Garden"
         - "Not sure / several"
     validations:
       required: true
